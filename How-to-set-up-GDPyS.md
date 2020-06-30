@@ -38,7 +38,9 @@ To generate GDPyS configuration file, run GDPyS (`main.py`) for the first time. 
 - `Chest2Wait` - The time (in minutes) required for players to wait between opening chest 2.
 - `CronThreadDelay` - The time (in minutes) between automatic cron being ran.
 - `LocalServer` - Enable only if running the server on localhost and you only want to access it from localhost.
-- `LegacyPasswords` - Enable to use passwords in the style of Cvolton's GMDPrivateServer (may be deprecated soon).
+- `LegacyPasswords` - Enable to use passwords in the style of Cvolton's GMDPrivateServer (may be deprecated soon in favour of password versions).
+- `MaxAccsPerIP` - The max accounts allowed to be registered on an IP.
+- `BannedLevelsHidden` - The levels of banned players will be hidden from search.
 - `CheatlessAC` - Global toggle for the Cheatless Anticheat. If set to false, all anticheat methods will be turned off.
 - `CheatlessExtremeDemonMinAttempts` - Minimum attempt count required for passing an extreme demon not to ban you.
 - `CheatlessScoreCheck` - Run checks on submitted scores to check if they are valid.
