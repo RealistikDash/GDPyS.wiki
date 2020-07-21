@@ -13,26 +13,26 @@ The level information route is accessed with a GET request. Replace the `<LevelI
 
 The response will looks similar to this:
 ```
-// 20200627233130
-// http://devvgdpys.ussr.pl/api/getlevel/9
+// 20200721234040
+// http://devvgdpys.ussr.pl/api/getlevel/22
 
 {
   "status": 200,
-  "id": 9,
-  "name": "Gamer",
+  "id": 22,
+  "name": "Reuploaded Level 2",
   "description": "",
-  "likes": 2,
-  "downloads": 7,
-  "customsong": false,
-  "songid": 0,
+  "likes": 0,
+  "downloads": 4,
+  "customsong": true,
+  "songid": 931349,
   "audiotrack": 0,
-  "uploaded": "1588969814",
-  "coins": 3,
-  "length": 3,
+  "uploaded": "1595098223",
+  "coins": 0,
+  "length": 0,
   "creator": {
-    "username": "Phyte",
-    "userid": 7,
-    "accountid": "7"
+    "username": "RealistikDash",
+    "userid": 4,
+    "accountid": "4"
   },
   "rate": {
     "difficulty": "demon",
@@ -42,6 +42,26 @@ The response will looks similar to this:
     "featured": false,
     "epic": false
   },
+  "comments": [
+    {
+      "userID": 1,
+      "username": "RealistikDash",
+      "comment": "ok",
+      "timestamp": 1595273372,
+      "likes": 0,
+      "percent": 32
+    },
+    {
+      "userID": 1,
+      "username": "RealistikDash",
+      "comment": "pa po pe",
+      "timestamp": 1595366985,
+      "likes": 0,
+      "percent": 0
+    }
+  ],
   "message": "Success!"
 }
 ```
+
+This response contains basic level stats such as likes, creator info and upload date alongside all the comments.
