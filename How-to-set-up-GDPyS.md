@@ -4,7 +4,7 @@ Setting up GDPyS is an easy task. However it will require knowledge of the envir
 ## Requirements
 
 - MySQL Server and Database
-- Python 3.6+
+- Python 3.7+
 - Git
 
 ## Downloading the GDPyS Code
